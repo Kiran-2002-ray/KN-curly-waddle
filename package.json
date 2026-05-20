@@ -1,0 +1,17 @@
+{
+  "name": "kn-curly-waddle",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace frontend run dev\" \"npm --workspace backend run start\"",
+    "start:frontend": "npm --workspace frontend run dev",
+    "start:backend": "npm --workspace backend run start",
+    "install:all": "npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

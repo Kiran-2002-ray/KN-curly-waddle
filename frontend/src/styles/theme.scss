@@ -1,0 +1,32 @@
+$body-bg-dark: #05060d;
+$body-bg-light: #f7f8fc;
+$surface-dark: rgba(14, 18, 38, 0.72);
+$surface-light: rgba(255, 255, 255, 0.72);
+$text-dark: #eef2ff;
+$text-light: #12131a;
+$link-accent: #7c5cff;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  --bg: #05060d;
+  --surface: rgba(14, 18, 38, 0.72);
+  --surface-strong: rgba(14, 18, 38, 0.92);
+  --text: #eef2ff;
+  --muted: #9aa3cb;
+  --border: rgba(255, 255, 255, 0.1);
+  --accent: #7c5cff;
+  --accent-soft: rgba(124, 92, 255, 0.14);
+}
+
+[data-theme='light'] {
+  --bg: #f7f8fc;
+  --surface: rgba(255, 255, 255, 0.84);
+  --surface-strong: rgba(255, 255, 255, 1);
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: rgba(15, 23, 42, 0.08);
+  --accent: #5b65ff;
+  --accent-soft: rgba(91, 101, 255, 0.12);
+}
